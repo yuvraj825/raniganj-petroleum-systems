@@ -1,0 +1,30 @@
+{
+  "n": 10,
+  "vector_mean_deg": 225.8,
+  "resultant_R": 0.7141,
+  "circular_std_deg": 47.0,
+  "rayleigh_z": 5.1,
+  "rayleigh_p_approx": 0.0061,
+  "significance": "Strong preferred direction (p<0.05)",
+  "sandstone_elongation_azimuth_deg": 225.8,
+  "optimal_well_azimuth_deg": 315.8,
+  "line_drive_injector_azimuth_deg": 225.8,
+  "recommended_pattern": "Line-drive (injectors N\u2013S, producers N\u2013S, spaced E\u2013W)",
+  "ntg_ramnagar": {
+    "ntg": 0.5,
+    "net_m": 9.0,
+    "gross_m": 18.0,
+    "coal_m": 2.0,
+    "percent_net": 50.0
+  },
+  "ntg_shunuri": {
+    "ntg": 0.5714,
+    "net_m": 6.0,
+    "gross_m": 10.5,
+    "coal_m": 0.0,
+    "percent_net": 57.1
+  },
+  "schematic_OGIP_ramnagar_MMscf_per_km2": 342.0,
+  "schematic_OGIP_shunuri_MMscf_per_km2": 228.0,
+  "reservoir_engineering_note": "Sandstone bodies elongated ~226\u00b0 (paleoflow direction). Line-drive pattern: align injector-producer rows at 226\u00b0. Optimal well azimuth for max reservoir width: 316\u00b0. NTG (Ramnagar) = 0.50 \u2192 schematic OGIP \u2248 342 MMscf/km\u00b2. Higher NTG in channel sandstones directly multiplies OGIP/reserves."
+}

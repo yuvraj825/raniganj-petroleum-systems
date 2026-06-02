@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Large data files (download separately)
+data/*.tif
+data/*.nc
+data/*.hdf5
+data/*.h5
+data/*.zip
+data/raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rasterio / GDAL lock files
+*.lock
+
+# Keep outputs structure but not large rasters
+outputs/**/*.tif
+
+# Keep all PNGs, CSVs, JSONs (small enough for GitHub)
+!outputs/**/*.png
+!outputs/**/*.csv
+!outputs/**/*.json

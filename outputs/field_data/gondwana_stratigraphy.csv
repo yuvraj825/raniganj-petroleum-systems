@@ -1,0 +1,7 @@
+Formation,Age_Ma_top,Age_Ma_base,Lithology,Env,Petroleum
+Suprapanchet,190,220,"Conglomerate, red/green sandstone, desiccation cracks",Post-Gondwana fluvial/lacustrine,Unconformity marker
+Panchet,220,240,"Red/green sandstone, siltstone, mudstone, cross-bedding, slumping","Fluvial, drier climate","Reservoir sandstone, cap rock"
+Raniganj,240,250,"Coal seams, sandstone, shale",Fluvial/deltaic,Secondary CBM reservoir
+Barren Measures,250,260,"Sandstone, shale, no coal",Lacustrine/floodplain,Interbedded seal
+Barakar,260,280,"Coal seams, sandstone, shale, flaser laminations",Braided fluvial/swamp,Primary CBM reservoir + source
+Talchir,280,290,"Tillite, boulder beds, dropstones, varved shale",Glacial/proglacial,"Regional seal, unconformity base"

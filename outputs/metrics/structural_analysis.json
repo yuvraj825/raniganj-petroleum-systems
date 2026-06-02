@@ -1,0 +1,21 @@
+{
+  "n_measurements": 38,
+  "mean_strike_deg": 91.8,
+  "mean_dip_deg": 44.1,
+  "fold_axis_trend_deg": 1.8,
+  "fold_axis_plunge_deg": 45.9,
+  "dominant_structural_trend": "E-W to WNW-ESE (~280\u00b0)",
+  "basement_lineaments": [
+    "E-W 280\u00b0",
+    "NW-SE 315\u00b0",
+    "NNE 020\u00b0"
+  ],
+  "basin_fault_trends": [
+    "N20\u00b0E (Talchir fault)",
+    "N25\u00b0E joint",
+    "N65\u00b0E joint"
+  ],
+  "estimated_Ro_percent": 1.8,
+  "maturity_window": "Dry gas / CBM (Ro > 1.3%)",
+  "reservoir_engineering_note": "E-W basement fabric controls Gondwana basin bounding faults. Hasdima shear zone (80\u00b0/65\u00b0N) poses fault-seal risk for structural traps. High-HFU basement rocks (Neph. Syenite 3.8, Charnockite 3.0 \u03bcW/m\u00b3) drive Barakar coal into dry gas/CBM window (Ro\u22481.8%). Basement-inherited N20\u00b0E and N65\u00b0E fractures provide secondary permeability."
+}

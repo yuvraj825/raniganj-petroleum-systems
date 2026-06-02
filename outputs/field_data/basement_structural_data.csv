@@ -1,0 +1,39 @@
+loc_id,rock,lat,lon,strike,dip,dip_dir_deg,campaign
+Loc1,Garnetiferous Granitic Gneiss,23.5314,86.8741,280.0,46.0,10.0,Purulia (Block E)
+Loc2,Enderbite,23.5313,86.8746,285.0,48.0,15.0,Purulia (Block E)
+Loc3,Enderbite,23.5331,86.8849,280.0,46.0,10.0,Purulia (Block E)
+Loc4,Garnetiferous Granitic Gneiss,23.5331,86.8849,250.0,70.0,340.0,Purulia (Block E)
+Loc5,Enderbite,23.5358,86.8839,280.0,52.0,10.0,Purulia (Block E)
+Loc6,Garnetiferous Granitic Gneiss,23.5335,86.8856,250.0,66.0,340.0,Purulia (Block E)
+Loc7,Enderbite,23.5316,86.8744,260.0,50.0,350.0,Purulia (Block E)
+Loc8,Enderbite,23.5341,86.8764,280.0,52.0,10.0,Purulia (Block E)
+Loc9,Garnetiferous Granitic Gneiss,23.5336,86.8768,270.0,46.0,0.0,Purulia (Block E)
+Loc10,Garnetiferous Granitic Gneiss,23.5352,86.8786,270.0,50.0,0.0,Purulia (Block E)
+Loc11,Garnetiferous Granitic Gneiss,23.5428,86.875,272.0,46.0,2.0,Purulia (Block E)
+Loc12,Garnetiferous Granitic Gneiss,23.5425,86.8764,250.0,30.0,340.0,Purulia (Block E)
+Loc13,Garnetiferous Granitic Gneiss,23.5622,86.8786,280.0,30.0,10.0,Purulia (Block E)
+Loc14T,Charnockite,23.5494,86.8758,238.0,35.0,328.0,Purulia (Block E)
+Loc14F,Gabbro / Mafic Granulite,23.5347,86.8847,342.0,32.0,72.0,Purulia (Block E)
+Loc17,Garnetiferous Granitic Gneiss,23.5453,86.8778,90.0,70.0,180.0,Purulia (Block E)
+Loc18,Garnetiferous Granitic Gneiss,23.5508,86.8775,90.0,44.0,180.0,Purulia (Block E)
+Loc20I,Garnetiferous Granitic Gneiss,23.544,86.8768,150.0,40.0,60.0,Purulia (Block E)
+Loc20II,Garnetiferous Granitic Gneiss,23.5441,86.8769,130.0,65.0,40.0,Purulia (Block E)
+Loc21A,Enderbite,23.5361,86.8694,90.0,0.0,180.0,Purulia (Block E)
+Loc21B,Garnetiferous Granitic Gneiss,23.5361,86.8694,90.0,33.0,180.0,Purulia (Block E)
+Loc22A,Garnetiferous Granitic Gneiss,23.5469,86.8739,90.0,30.0,180.0,Purulia (Block E)
+Loc22B,Enderbite,23.5361,86.8694,90.0,0.0,90.0,Purulia (Block E)
+Loc23A,Enderbite,23.5475,86.8711,315.0,0.0,45.0,Purulia (Block E)
+G_Mig1,Migmatite / Leucosome,23.5207,86.826,85.0,30.0,175.0,Purulia (Block E)
+G_Mig2,Migmatite / Leucosome,23.5239,86.8257,95.0,48.0,185.0,Purulia (Block E)
+G_Ano,Gabbro / Mafic Granulite,23.4561,86.8944,80.0,35.0,170.0,Purulia (Block E)
+G_Cha,Charnockite,23.5444,86.9111,238.0,35.0,328.0,Purulia (Block E)
+G_Nep,Nepheline Syenite / Syenite,23.5504,86.8014,100.0,40.0,190.0,Purulia (Block E)
+Hasdima,Mylonite / Shear Zone,23.5311,86.8744,80.0,65.0,170.0,Purulia (Block E)
+Maithon_Dam,Gabbro / Mafic Granulite,23.7851,86.8119,75.0,50.0,315.0,Maithon
+Tiluri_Hill,Garnetiferous Granitic Gneiss,23.5537,86.9121,120.0,30.0,315.0,Maithon
+Tiluri_Saltora,Mylonite / Shear Zone,23.5463,86.9185,80.0,55.0,170.0,Maithon
+Saltora_Ano,Gabbro / Mafic Granulite,23.5117,86.9643,80.0,30.0,170.0,Maithon
+Saltora_Gran,Charnockite,23.5117,86.9643,90.0,35.0,180.0,Maithon
+Loc2_Gabbro,Gabbro / Mafic Granulite,23.906,86.8414,40.0,40.0,130.0,Maithon
+Loc5_GneissGab,Gabbro / Mafic Granulite,23.9669,86.8228,320.0,40.0,50.0,Maithon
+Loc6_CoFold,Gabbro / Mafic Granulite,23.9745,86.8325,340.0,30.0,225.0,Maithon

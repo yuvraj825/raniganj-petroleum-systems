@@ -1,0 +1,8 @@
+depth_m,lithology,grain_size,structure
+0.0,Sandstone,coarse,River channel (top)
+2.0,Siltstone,fine,Transitional beds
+3.5,Shale,fine,Overbank
+5.0,Carbonaceous shale,fine,Pre-coal carbonaceous
+6.5,Coal,none,Duburdi Coal Seam (3m)
+9.5,Carbonaceous shale,fine,Post-coal shale
+10.5,Shale,fine,Shale cap

@@ -1,0 +1,29 @@
+{
+  "ntg_ramnagar": {
+    "ntg": 0.5,
+    "net_m": 9.0,
+    "gross_m": 18.0,
+    "coal_m": 2.0,
+    "percent_net": 50.0
+  },
+  "ntg_shunuri": {
+    "ntg": 0.5714,
+    "net_m": 6.0,
+    "gross_m": 10.5,
+    "coal_m": 0.0,
+    "percent_net": 57.1
+  },
+  "ntg_duburdi": {
+    "ntg": 0.1905,
+    "net_m": 2.0,
+    "gross_m": 10.5,
+    "coal_m": 3.0,
+    "percent_net": 19.0
+  },
+  "gr_cutoffs": {
+    "clean_sand_api": 30,
+    "shale_point_api": 120,
+    "ntg_cutoff_api": 75
+  },
+  "reservoir_note": "NTG (Ramnagar Barakar) = 0.50 \u2014 9.0m net sand / 18.0m gross. Coal = 3.0m (Duburdi seam). OGIP \u221d NTG: 10% NTG increase \u2192 10% OGIP increase. GR cut-off = 75 API (Vshale = 0.5 line)."
+}

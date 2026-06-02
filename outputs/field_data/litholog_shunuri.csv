@@ -1,0 +1,8 @@
+depth_m,lithology,grain_size,structure
+0.0,Sandstone,coarse,PCD structures (top)
+1.5,Siltstone,fine,Small scale slump structures
+3.0,Siltstone,fine,Shale/silt
+4.5,Sandstone,coarse,Shale pebbles 1.5m
+7.5,Sandstone,medium,Sand
+9.0,Siltstone,fine,Silt
+10.5,Mudstone,clay,Clay (base)

@@ -1,0 +1,41 @@
+{
+  "RandomForest": {
+    "OA": 0.8182,
+    "MacroF1": 0.8518,
+    "CV_F1_mean": 0.8995,
+    "CV_F1_std": 0.0254
+  },
+  "LightGBM": {
+    "OA": 0.7273,
+    "MacroF1": 0.7264
+  },
+  "best_model": "RandomForest",
+  "n_train_SMOTE": 540,
+  "n_test": 55,
+  "n_classes": 9,
+  "class_names": [
+    "Barakar Formation",
+    "Charnockite",
+    "Enderbite",
+    "Gabbro / Mafic Granulite",
+    "Garnetiferous Granitic Gneiss",
+    "Mylonite / Shear Zone",
+    "Nepheline Syenite / Syenite",
+    "Panchet / Suprapanchet",
+    "Talchir Formation"
+  ],
+  "per_class_F1": {
+    "Barakar Formation": 1.0,
+    "Charnockite": 0.6,
+    "Enderbite": 0.7619,
+    "Gabbro / Mafic Granulite": 0.9091,
+    "Garnetiferous Granitic Gneiss": 0.8235,
+    "Mylonite / Shear Zone": 0.5714,
+    "Nepheline Syenite / Syenite": 1.0,
+    "Panchet / Suprapanchet": 1.0,
+    "Talchir Formation": 1.0
+  },
+  "feature_count": 27,
+  "pca_variance_explained_pct": 99.9,
+  "reservoir_engineering_note": "Barakar Formation (dark spectral signature, low NDVI) correctly mapped along basin floor. Mylonite/Shear Zone contacts with Barakar flagged as fault-seal risk zones. Ferrous Mineral Index correctly identifies Gabbro/Mafic Granulite (high B11/B8) \u2014 validated by SHAP."
+}

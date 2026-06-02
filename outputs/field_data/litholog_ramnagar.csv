@@ -1,0 +1,14 @@
+depth_m,lithology,grain_size,structure
+0.0,Sandstone,coarse,River channel facies (top)
+1.5,Sandstone,medium,Transitional beds
+3.0,Shale,fine,Overbank silt
+4.5,Carbonaceous shale,fine,Flaser laminations
+6.0,Coal,none,Barakar coal seam (Duburdi)
+8.0,Carbonaceous shale,fine,Above coal seam
+9.0,Shale,fine,Alternating sand/shale
+10.5,Sandstone,medium,Trough cross-bedding (thick)
+12.0,Sandstone,fine,Trough cross-bedding (thin)
+13.5,Sandstone,medium,Tabular cross-bedding
+15.0,Siltstone,fine,PCD structures
+16.5,Sandstone,medium,Trough cross-bedding (base)
+18.0,Siltstone,fine,PCD structures at base
